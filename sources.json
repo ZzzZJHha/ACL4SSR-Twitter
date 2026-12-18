@@ -1,0 +1,9 @@
+{
+  "verified_month": "2026-12",
+  "domain_count": 28,
+  "sha256": {
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/config/ACL4SSR_Online_Full_Google.ini": "048e80414e422fe3a36cba924994c27d11a219a8301c86e3bc7492acb44aab2a",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Twitter.list": "ff968d35bc3edf6c9470cd524d4042488de468bee79ebc6b35491e5029415d27",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/twitter": "05fee908ab80f262be5f603b24d3bdaa60aee1005ccc1cec988bab9236061116"
+  }
+}
